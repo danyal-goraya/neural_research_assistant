@@ -1,0 +1,38 @@
+# ───── Python ─────
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ───── HuggingFace Model Cache ─────
+# These are large downloaded model files — don't commit them
+*.bin
+*.safetensors
+*.ot
+models/cache/
+~/.cache/huggingface/
+hf_cache/
+model_cache/
+
+# ───── ChromaDB Local Data ─────
+knowledge_base/chromadb/chroma.sqlite3
+knowledge_base/chromadb/*.parquet
+knowledge_base/chromadb/index/
+
+# ───── Streamlit ─────
+.streamlit/secrets.toml
+
+# ───── Logs & Temp ─────
+*.log
+*.tmp
+output/
+
+# ───── OS ─────
+.DS_Store
+Thumbs.db
